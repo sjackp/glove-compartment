@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.0.1
+
+- Your saved gloves now stay on when you wear a helmet.
+- Fixed **Gloves** missing from the wardrobe on larp-more-better.
+
+**To update from 2.0:** Close the game and replace `Gloves.dll`. Keep `Gloves.ini`, which holds your saved choices. If you use Too Much Baggage, update it to 2.0.1 too. Coming from 1.2.5 or older? Follow the steps under v2.0.
+
+**Tested on:** I tested 2.0.1 on Vodka 0.9.0, larp-more-better 0.8.1 and LarpCity v1.4-rc.2, together with my other mods.
+
 ## v2.0
 
 **Gloves** is now part of the game’s own wardrobe menu. Pick from nine types, then browse the tiles while your character tries each pair on.
