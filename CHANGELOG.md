@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.0.3
+
+- Fixed **Gloves** missing from the wardrobe when Leonida Outfitters is installed.
+- If **Gloves** still can't be added, `Gloves.log` now says why.
+
+**To update from 2.0, 2.0.1 or 2.0.2:** Close the game and replace `Gloves.dll`. Keep `Gloves.ini`, which holds your saved choices. If you use Too Much Baggage with Leonida Outfitters, update it to 2.0.3 too. Coming from 1.2.5 or older? Follow the steps under v2.0.
+
+**Tested on:** I tested 2.0.3 with Leonida Outfitters 2.1.0: its Wardrobe Studio version on Vodka 0.9.0 and its Immersive version on larp-more-better 0.8.1. LarpCity v1.4-rc.2 was last tested with 2.0.2. The Immersive + Pause Menu version of Leonida Outfitters hasn't been tested.
+
 ## v2.0.2
 
 - Compatibility fixes. **Gloves** no longer goes missing from the wardrobe when other mods are installed, including Too Much Baggage and Brian's Boatworks & Marina.
