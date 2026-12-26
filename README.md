@@ -2,7 +2,7 @@
 
 # Glove Compartment
 
-Choose from 127 pairs of gloves for Jason and 112 for Lucia in the game’s own wardrobe, including hidden, story-exclusive and NPC styles.
+Choose from 124 pairs of gloves for Jason and 111 for Lucia in the game’s own wardrobe, including hidden, story-exclusive and NPC styles.
 
 [**Download**](https://github.com/sjackp/glove-compartment/releases/latest) · [Install](#install) · [Guide](GUIDE.md) · [Changelog](CHANGELOG.md) · [Report a problem](#report-a-problem) · [Discord](https://discord.gg/uFNfZY4MCX) · [Fluxer](https://fluxer.gg/YsZkVK3l)
 
@@ -28,13 +28,13 @@ You don’t need ViceHook or VISE.
 
 Using ViceHook or VISE? The steps are the same. `Gloves.dll` still goes in your mods folder, and there are no icons or other files to copy.
 
-**Updating from 2.0, 2.0.1 or 2.0.2?** Close the game and replace `Gloves.dll`. Your saved choices stay.
+**Updating from any 2.0 version?** Close the game and replace `Gloves.dll`. Your saved choices stay.
 
-**Updating from 1.2.5 or older?** Close the game and delete `Gloves.asi` and the `GlovesUI` folder from your mods folder, then copy in `Gloves.dll`. Keep `Gloves.ini`, which holds your saved choices. If you use Too Much Baggage, update it to 2.0.3 at the same time.
+**Updating from 1.2.5 or older?** Close the game and delete `Gloves.asi` and the `GlovesUI` folder from your mods folder, then copy in `Gloves.dll`. Keep `Gloves.ini`, which holds your saved choices. If you use Too Much Baggage, update it to 2.1 at the same time.
 
 ## How to use it
 
-Open **Accessories** at any wardrobe, choose **Gloves**, then pick one of nine types, such as Sports, Work or Tactical. Move across the tiles and your character tries on each pair as you go. Press **Wear** to keep one.
+Open **Accessories** at any wardrobe, choose **Gloves**, then pick one of eight types, such as Sports, Work or Tactical. Move across the tiles and your character tries on each pair as you go. Press **Wear** to keep one.
 
 A check marks the one you saved. To go back to the outfit’s own gloves, highlight that tile and press **Remove**.
 
@@ -46,7 +46,7 @@ Fit can look off with some long sleeves.
 
 - **Gloves isn’t under Accessories.** Look for `Gloves.log` in your mods folder. No log means the launcher didn’t load the mod, so check that **Native mods** is on. If there is a log, it says what couldn’t start.
 - **The row looks like the old version.** Delete `Gloves.asi` from your mods folder and restart the game.
-- **The tile color is wrong.** Tile colors are matched by name and can be wrong. Go by the gloves on your character.
+- **The tile doesn’t show a pattern.** Tiles show a pair’s main colors only. Go by the gloves on your character.
 
 More in [known issues](GUIDE.md#known-issues).
 

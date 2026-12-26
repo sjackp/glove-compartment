@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.1
+
+- Glove tiles now show each pair's real colors.
+- Removed the Hand Wraps type, because they looked scuffed. Outfits saved with hand wraps go back to their own gloves.
+
+**To update from any 2.0 version:** Close the game and replace `Gloves.dll`. Keep `Gloves.ini`, which holds your saved choices. If you use Too Much Baggage, update it to 2.1 too. Coming from 1.2.5 or older? Follow the steps under v2.0.
+
 ## v2.0.3
 
 - Fixed **Gloves** missing from the wardrobe when Leonida Outfitters is installed.

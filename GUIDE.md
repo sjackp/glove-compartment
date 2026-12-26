@@ -36,7 +36,7 @@ Open **Accessories** at a wardrobe, choose **Gloves**, then pick a type such as 
 
 A check marks the pair you saved for this outfit. To go back to the outfit’s own gloves, highlight that tile and press **Remove**.
 
-There are 127 pairs for Jason and 112 for Lucia, in nine types. Highlighting a tile only previews it. Nothing is saved until you press Wear.
+There are 124 pairs for Jason and 111 for Lucia, in eight types. Highlighting a tile only previews it. Nothing is saved until you press Wear.
 
 ### How choices are matched
 
@@ -48,7 +48,7 @@ Putting on a hat, glasses, mask, headgear or body armor keeps your gloves. Pairs
 
 | Symptom | What to do |
 |---|---|
-| A tile’s color doesn’t match the pair | Known. Colors are matched by name for now. Go by the preview on your character |
+| A tile doesn’t show the pair’s pattern | Known. Tiles show the main colors only. Go by the preview on your character |
 | The first pair doesn’t show when the tiles first open | Known. Move to another tile and back |
 | The title above the glove types is blank | Known. It doesn’t affect anything else |
 | Fit looks off with long sleeves | Fit with long sleeves can vary |
