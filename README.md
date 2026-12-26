@@ -8,6 +8,10 @@ Choose from 124 pairs of gloves for Jason and 111 for Lucia in the game’s own 
 
 </div>
 
+<!-- photos -->
+![Lucia trying on chemical gloves at the wardrobe](images/cover.jpg)
+<!-- /photos -->
+
 ---
 
 ## What you need
@@ -35,6 +39,12 @@ Using ViceHook or VISE? The steps are the same. `Gloves.dll` still goes in your 
 ## How to use it
 
 Open **Accessories** at any wardrobe, choose **Gloves**, then pick one of eight types, such as Sports, Work or Tactical. Move across the tiles and your character tries on each pair as you go. Press **Wear** to keep one.
+
+<!-- photos -->
+| Pick a type | Try them on |
+| --- | --- |
+| ![The eight types of gloves in the wardrobe](images/types.jpg) | ![Jason wearing casual gloves](images/jason-casual.jpg) |
+<!-- /photos -->
 
 A check marks the one you saved. To go back to the outfit’s own gloves, highlight that tile and press **Remove**.
 
