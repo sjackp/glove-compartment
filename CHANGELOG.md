@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.1.1
+
+- The mod should now start on versions of larp-more-better where `Gloves.log` said the game build wasn't found.
+- Gloves should now show on your character in more stores.
+- If they don't show in a store, `Gloves.log` now has more details to help find out why.
+
+**To update from 2.0 or newer:** Close the game and replace `Gloves.dll`. Keep `Gloves.ini`, which holds your saved choices. If you use Too Much Baggage, update it to 2.1.1 too. Coming from 1.2.5 or older? Follow the steps under v2.0.
+
 ## v2.1
 
 - Glove tiles now show each pair's real colors.

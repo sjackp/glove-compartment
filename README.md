@@ -32,9 +32,9 @@ You don’t need ViceHook or VISE.
 
 Using ViceHook or VISE? The steps are the same. `Gloves.dll` still goes in your mods folder, and there are no icons or other files to copy.
 
-**Updating from any 2.0 version?** Close the game and replace `Gloves.dll`. Your saved choices stay.
+**Updating from 2.0 or newer?** Close the game and replace `Gloves.dll`. Your saved choices stay.
 
-**Updating from 1.2.5 or older?** Close the game and delete `Gloves.asi` and the `GlovesUI` folder from your mods folder, then copy in `Gloves.dll`. Keep `Gloves.ini`, which holds your saved choices. If you use Too Much Baggage, update it to 2.1 at the same time.
+**Updating from 1.2.5 or older?** Close the game and delete `Gloves.asi` and the `GlovesUI` folder from your mods folder, then copy in `Gloves.dll`. Keep `Gloves.ini`, which holds your saved choices. If you use Too Much Baggage, update it to 2.1.1 at the same time.
 
 ## How to use it
 
