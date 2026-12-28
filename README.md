@@ -6,6 +6,8 @@ Choose from 124 pairs of gloves for Jason and 111 for Lucia in the game’s own 
 
 [**Download**](https://github.com/sjackp/glove-compartment/releases/latest) · [Install](#install) · [Guide](GUIDE.md) · [Changelog](CHANGELOG.md) · [Report a problem](#report-a-problem) · [Discord](https://discord.gg/uFNfZY4MCX) · [Fluxer](https://fluxer.gg/YsZkVK3l)
 
+On Linux with PengVIn? Get the PengVIn build from the [Releases page](https://github.com/sjackp/glove-compartment/releases/tag/pengvin-v2.1.2).
+
 </div>
 
 <!-- photos -->
